@@ -9,7 +9,8 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
 h1,h2,h3,h4{font-family:'Baloo 2',cursive;font-weight:800;letter-spacing:0.5px}
-body{background:#FFF8F0;color:#222}
+body{background:#FFF8F0;color:#222;font-weight:600;}
+p,span,div,li{font-weight:600;}
 header{background:#FF4D00;color:#fff;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
 header h1{font-size:22px}
 header span{font-size:12px;background:#fff;color:#FF4D00;padding:4px 8px;border-radius:20px}
@@ -19,18 +20,18 @@ header span{font-size:12px;background:#fff;color:#FF4D00;padding:4px 8px;border-
 .btn{background:#FF4D00;color:#fff;border:none;padding:13px 24px;border-radius:30px;font-weight:700;font-size:15px;cursor:pointer}
 .btn-green{background:#25D366}
 .badge{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-.badge div{background:#fff;color:#222;padding:8px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.badge div{background:#fff;color:#222;padding:8px 14px;border-radius:20px;font-size:13px;font-weight:700}
 section{padding:22px 16px;max-width:900px;margin:auto}
 h3{font-size:22px;margin-bottom:4px}
-.sub{color:#777;font-size:14px;margin-bottom:14px}
+.sub{color:#777;font-size:14px;margin-bottom:14px;font-weight:600}
 .combo{background:#FFE9DC;border:2px dashed #FF4D00;border-radius:16px;padding:16px;margin-bottom:18px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:600px){.grid{grid-template-columns:1fr}}
 .card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.08)}
 .card img{width:100%;height:150px;object-fit:cover}
 .card-body{padding:14px}
-.card-body h4{font-size:17px;color:#7b0f0f !important;}
-.card-body p{font-size:13px;color:#777;margin:4px 0 10px}
+.card-body h4{font-size:17px;color:#7b0f0f !important;font-weight:800;}
+.card-body p{font-size:13px;color:#777;margin:4px 0 10px;font-weight:600}
 .price-row{display:flex;justify-content:space-between;align-items:center}
 .price{font-weight:800;font-size:18px;color:#FF4D00}
 .add{background:#111;color:#fff;border:none;padding:8px 16px;border-radius:20px;cursor:pointer}
@@ -40,26 +41,27 @@ h3{font-size:22px;margin-bottom:4px}
 .sheet{background:#fff;width:100%;max-width:600px;max-height:85vh;overflow:auto;border-radius:20px 20px 0 0;padding:20px}
 .item{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #eee}
 .qty button{padding:4px 10px;border-radius:50%;border:1px solid #ddd;background:#fff;cursor:pointer}
-input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin:8px 0}
-footer{text-align:center;padding:20px;color:#888;font-size:13px}
-/* LOGO PEDDAGA + DOLLY'S KITCHEN 60 + MONOTYPE CORSIVA */
-.main-title{font-size:60px !important;font-family:'Monotype Corsiva','Comic Sans MS',cursive !important;color:#f5c542 !important;line-height:1.1;}
+input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin:8px 0;font-weight:600}
+footer{text-align:center;padding:20px;color:#888;font-size:13px;font-weight:600}
+/* DOLLY'S KITCHEN 72 + MONOTYPE CORSIVA */
+.main-title{font-size:72px !important;font-family:'Monotype Corsiva','Comic Sans MS',cursive !important;color:#f5c542 !important;line-height:1.1;}
 .logo-img{width:250px !important;height:250px !important;}
+/* BEST COMBO / FULL MENU / WHY - BLUE */
+.section-blue{color:#1a4dff !important;}
 </style>
 </head>
 <body>
 
 <div class="hero">
 <img src="logo.png" alt="Dolly's Kitchen" class="logo-img" style="width:250px;height:250px;border-radius:50%;object-fit:cover;border:4px solid white;box-shadow:0 10px 30px rgba(0,0,0,0.4);">
-<h2 class="main-title" style="font-size:60px;font-family:'Monotype Corsiva','Comic Sans MS',cursive;color:#f5c542;margin-top:14px;">Dolly's Kitchen</h2>
-<p style="font-size:18px;font-weight:600;letter-spacing:1px;">Mancherial • Home Style Food</p>
-<p>Chicken Curry • Bagara Rice • Pasta • Maggi </p>
+<h2 class="main-title" style="font-size:72px;font-family:'Monotype Corsiva','Comic Sans MS',cursive;color:#f5c542;margin-top:14px;">Dolly's Kitchen</h2>
+<p style="font-size:18px;font-weight:700;letter-spacing:1px;">Mancherial • Home Style Food</p>
 <button class="btn" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">Order Now →</button>
-<div class="badge"><div>🚚 FREE Delivery in Mancherial</div><div>⭐ Fresh & Hot</div><div>💳 UPI Payment</div></div>
+<div class="badge"><div>🚚 FREE Delivery in Mancherial</div><div>Fresh & Hygienic</div></div>
 </div>
 
 <section id="menu">
-<h2 style="color:#f5c542;">Best Combo</h2>
+<h2 style="color:#1a4dff;">Best Combo</h2>
 <p class="sub">Mancherial lo most loved combo</p>
 <div class="combo">
 <h4 style="color:#7b0f0f;">Chicken Curry + Bagara Rice</h4>
@@ -67,14 +69,14 @@ footer{text-align:center;padding:20px;color:#888;font-size:13px}
 <div class="price-row"><span class="price">₹349 <s style="color:#999;font-size:14px">₹400</s></span><button class="add" onclick="add('Chicken Curry + Bagara Rice Combo',349)">+ ADD</button></div>
 </div>
 
-<h2 style="color:#f5c542;">Full Menu</h2>
+<h2 style="color:#1a4dff;">Full Menu</h2>
 <p class="sub">Lunch & Snacks • 11 AM - 9 PM</p>
 <div class="grid" id="menuGrid"></div>
 </section>
 
 <section>
-<h2 style="color:#f5c542;">Why Dolly's Kitchen</h2>
-<p style="font-size:14px;line-height:1.7;color:#555;margin-top:8px">✅ 100% Home Style Taste<br>✅ Free Delivery All Over Mancherial<br>✅ Easy UPI Payment - PhonePe / GPay / Paytm<br>✅ Order on WhatsApp in 30 Seconds</p>
+<h2 style="color:#1a4dff;">Why Dolly's Kitchen</h2>
+<p style="font-size:14px;line-height:1.7;color:#555;margin-top:8px;font-weight:600">✅ 100% Home Style Taste<br>✅ Free Delivery All Over Mancherial<br>✅ Easy UPI Payment - PhonePe / GPay / Paytm<br>✅ Order on WhatsApp in 30 Seconds</p>
 <a href="https://wa.me/919490545981?text=Hi%20Dolly's%20Kitchen!%20I%20want%20to%20order" target="_blank"><button class="btn btn-green" style="width:100%;margin-top:14px">Chat on WhatsApp</button></a>
 </section>
 
@@ -125,7 +127,7 @@ renderMenu();
 </script>
 <div class="section" id="feedback" style="text-align:center;">
 <h2 style="color:#d35400;">⭐ Customer Feedback</h2>
-<p style="margin:10px 0 20px;">Maa food ela anipinchindi? Cheppandi!</p>
+<p style="margin:10px 0 20px;font-weight:600;">Maa food ela anipinchindi? Cheppandi!</p>
 
 <input id="fbName" type="text" placeholder="Mee Peru" style="width:90%;max-width:400px;padding:12px;margin:6px;border-radius:10px;border:1px solid #ddd;display:block;margin-left:auto;margin-right:auto;">
 <select id="fbStar" style="width:90%;max-width:400px;padding:12px;margin:6px;border-radius:10px;border:1px solid #ddd;">
