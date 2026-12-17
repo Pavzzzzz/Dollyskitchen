@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Bree+Serif&display=swap" rel="stylesheet">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dolly's Kitchen - Mancherial | Order Online</title>
@@ -42,16 +43,15 @@ h3{font-size:22px;margin-bottom:4px}
 input,textarea{width:100%;padding:12px;border:1px solid #ddd;border-radius:10px;margin:8px 0}
 footer{text-align:center;padding:20px;color:#888;font-size:13px}
 </style>
+<style>
+body{ background:#2b0a0a !important; color:#fff8f0 !important; }
+.section{ background:#fff8f0 !important; color:#2b0a0a !important; border-radius:18px; margin:15px; }
+h1,h2,h3{ color:#d35400 !important; }
+button, .order-btn{ background:#e67e22 !important; color:white !important; }
+a{ color:#f5c542 !important; }
+</style>
 </head>
 <body>
-
-<header>
-<div style="display:flex;align-items:center;gap:10px;">
-<img src="logo.png" alt="Dolly's Kitchen Logo" style="width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid white;">
-<div><h1>Dolly's Kitchen</h1><small>Mancherial • Free Delivery</small></div>
-</div>
-<span>OPEN • Lunch & Snacks</span>
-</header>
 
 <div class="hero">
 <img src="logo.png" alt="Dolly's Kitchen" style="width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid white;box-shadow:0 10px 30px rgba(0,0,0,0.4);">
@@ -126,6 +126,32 @@ function renderCart(){let h='';let t=0;for(let k in cart){let it=cart[k];t+=it.q
 function payAndOrder(){let t=0;for(let k in cart) t+=cart[k].qty*cart[k].price;if(t==0){alert('Cart empty');return}let upi=`upi://pay?pa=8639555814-2@ybl&pn=Dolly's Kitchen&am=${t}&cu=INR&tn=Dolly's Kitchen Order`;window.location.href=upi;}
 function sendWhatsApp(){let name=document.getElementById('custName').value;let phone=document.getElementById('custPhone').value;let addr=document.getElementById('custAddr').value;if(!name||!phone||!addr){alert('Please fill Name, Phone, Address');return}let msg=`Hi Dolly's Kitchen! New Order%0A%0A`;for(let k in cart){msg+=`${k} x ${cart[k].qty} = ₹${cart[k].qty*cart[k].price}%0A`}let t=0;for(let k in cart) t+=cart[k].qty*cart[k].price;msg+=`%0ATotal: ₹${t} (Paid via UPI)%0AName: ${name}%0APhone: ${phone}%0AAddress: ${addr}`;window.open(`https://wa.me/919490545981?text=${msg}`,'_blank');}
 renderMenu();
+</script>
+<div class="section" id="feedback" style="text-align:center;">
+<h2 style="color:#d35400;">⭐ Customer Feedback</h2>
+<p style="margin:10px 0 20px;">Maa food ela anipinchindi? Cheppandi!</p>
+
+<input id="fbName" type="text" placeholder="Mee Peru" style="width:90%;max-width:400px;padding:12px;margin:6px;border-radius:10px;border:1px solid #ddd;display:block;margin-left:auto;margin-right:auto;">
+<select id="fbStar" style="width:90%;max-width:400px;padding:12px;margin:6px;border-radius:10px;border:1px solid #ddd;">
+<option>⭐⭐⭐⭐⭐ - Super</option>
+<option>⭐⭐⭐⭐ - Bagundi</option>
+<option>⭐⭐⭐ - Parvaledu</option>
+<option>⭐⭐ - Baaledu</option>
+<option>⭐ - Nachaledu</option>
+</select>
+<textarea id="fbMsg" placeholder="Mee feedback ikkada rayandi..." style="width:90%;max-width:400px;padding:12px;margin:6px;border-radius:10px;border:1px solid #ddd;height:90px;"></textarea>
+<br>
+<button onclick="sendFeedback()" style="background:#25D366;color:white;border:none;padding:13px 28px;border-radius:25px;font-size:16px;font-weight:700;cursor:pointer;">Feedback Pampu</button>
+</div>
+
+<script>
+function sendFeedback(){
+var name=document.getElementById('fbName').value || "Customer";
+var star=document.getElementById('fbStar').value;
+var msg=document.getElementById('fbMsg').value || "No message";
+var text="New Feedback - Dolly's Kitchen%0A%0AName: "+name+"%0ARating: "+star+"%0AFeedback: "+msg;
+window.open("https://wa.me/919490545981?text="+text,"_blank");
+}
 </script>
 </body>
 </html>
